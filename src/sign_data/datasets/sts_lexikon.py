@@ -12,7 +12,7 @@ any entry, but a trial of the lexicon against itself needs a class.
 separate step. Until they exist, a trial may draw its reference from the same model signer as the
 query.
 
-Expects the crawl in data/raw/sts-lexikon (`scripts/sign_data/download_sts_lexikon.py`, see README).
+Expects the crawl in data/raw/sts-lexikon (`scripts/sign_data/download_sts_lexikon.py`, see src/sign_data/README.md).
 Run from the repo root:
     uv run python -m sign_data.datasets.sts_lexikon             # every entry
     uv run python -m sign_data.datasets.sts_lexikon --signs 20  # a sample

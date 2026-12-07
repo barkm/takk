@@ -2,7 +2,7 @@
 
 ASL-LEX codes each sign's phonology (of its first morpheme): handshape, location, movement and more,
 and links most entries to an entry of ASL SignBank, which has one entry per sign form.
-Expects `Data Files/signdata.csv` downloaded into RAW_DIR (see README.md).
+Expects `Data Files/signdata.csv` downloaded into RAW_DIR (see src/sign_data/README.md).
 """
 
 from pathlib import Path

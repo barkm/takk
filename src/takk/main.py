@@ -11,7 +11,7 @@ lead to them.
 No dataset, no prepared store and no training run is read here, which is what lets this run in a
 container that holds none of them.
 
-The page is a separate site (`frontend/`, see README) that reaches this server through a proxy in
+The page is a separate site (`frontend/`, see frontend/README.md) that reaches this server through a proxy in
 development, so this is one of two processes:
     uv run takk                      # this, on port 8002
     cd frontend && npm run dev       # the page, on port 5173, which is the port to open and forward

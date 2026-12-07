@@ -4,7 +4,7 @@ WLASL is distributed as links to YouTube and ASL dictionary sites, many of them 
 used here come from a mirror of the surviving ones (11,880 of the 21,083 instances), the glosses and
 signer ids from WLASL's own metadata. Each video is one sign instance, already trimmed. Instances
 without a video are skipped. Expects the mirror unpacked in data/raw/wlasl, i.e. WLASL_v0.3.json and
-the videos somewhere below it (see README).
+the videos somewhere below it (see src/sign_data/README.md).
 
 Extraction takes about two hours; an interrupted run resumes where it left off when run again. Run
 from the repo root:

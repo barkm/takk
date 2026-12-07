@@ -1,7 +1,7 @@
 """What a learner can search for and choose to learn.
 
 Everything here is built from the crawl of Svenskt teckenspråkslexikon
-(`data/raw/sts-lexikon/entries.jsonl`, see the README), so nothing is generated and no LLM is
+(`data/raw/sts-lexikon/entries.jsonl`, see src/sign_data/README.md), so nothing is generated and no LLM is
 involved. A learner searches for a word or for a theme and ticks the signs they want; there are no
 ready-made lists to turn on.
 
